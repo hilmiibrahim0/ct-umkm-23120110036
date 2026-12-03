@@ -11,9 +11,9 @@ Repo ini harus **Public** dengan nama `ct-umkm-<NIM>`, supaya dosen bisa membuka
 
 | | |
 |---|---|
-| NIM | `<isi: NIM>` |
+| NIM | `23120110036` |
 | Nama panggilan (opsional) | `<isi: boleh dikosongkan>` |
-| Repo | `https://github.com/<isi: username>/ct-umkm-<isi: NIM>` |
+| Repo | `https://github.com/hilmiibrahim0/ct-umkm-23120110036` |
 
 ## 2. Kasus
 
@@ -21,12 +21,12 @@ Salin dari bank studi kasus, lalu tulis ulang masalahnya dengan kalimatmu sendir
 
 | | |
 |---|---|
-| Nomor kasus | `<isi: nomor>` |
-| Jenis UMKM | `<isi: jenis UMKM dari bank kasus>` |
-| Kelompok kasus | `<isi: misalnya Antrean & status order>` |
-| Masalah utama (bank kasus) | `<isi: salin persis>` |
-| Masalah utama (kalimatku) | `<isi: satu kalimat yang menyebut siapa yang rugi dan kapan masalah itu terjadi>` |
-| Tantangan Bonus | `<isi: salin dari bank kasus>` |
+| Nomor kasus | `15` |
+| Jenis UMKM | `Warteg` |
+| Kelompok kasus | `Kasir/POS` |
+| Masalah utama (bank kasus) | `Kasir menghitung lauk satu per satu, rekap harian tidak ada>` |
+| Masalah utama (kalimatku) | `Kasir harus menghitung harga lauk satu per satu saat pelanggan membayar, sementara pemilik warung belum memiliki rekap transaksi harian.` |
+| Tantangan Bonus | `Laporan menu terlaris & jam paling ramai` |
 
 ## 3. Data lapangan: rencana dan realisasi
 
@@ -36,9 +36,9 @@ Jalur yang saya pilih: `<isi: narasumber / transaksi>`
 
 | Kode | Siapa (peran, tanpa nama) | Hubungan dengan kasus | Rencana (cara, minggu) | Realisasi |
 |---|---|---|---|---|
-| N1 | `<isi: misalnya pemilik usaha laundry dekat kampus>` | `<isi: UMKM sejenis kasus saya>` | `<isi: tatap muka, PTS−4>` | `<isi: belum / selesai, lihat docs/01>` |
-| N2 | `<isi: peran>` | `<isi: hubungan>` | `<isi: rencana>` | `<isi: realisasi>` |
-| N3 | `<isi: peran>` | `<isi: hubungan>` | `<isi: rencana>` | `<isi: realisasi>` |
+| N1 | `Pemilik Warung` | `Mengelola usaha dan pencatatan penjualan` | `Tatap muka, PTS−4` | `belum` |
+| N2 | `Penjaga warung` | `Melakukan penghitungan harga lauk dan pembayaran` | `Tatap muka dan observasi, PTS−4` | `belum` |
+| N3 | `Pelanggan warung` | `Mengalami proses pemilihan lauk dan pembayaran` | `Wawancara singkat, PTS−4` | `Belum` |
 
 Kalau memilih jalur transaksi, isi satu baris saja: kode `T`, sumber catatan (misalnya buku nota pemilik), rencana pengambilan, realisasi.
 
@@ -69,10 +69,10 @@ Salin Fitur Wajib dari bank kasus **apa adanya**: setiap butir yang dipisah koma
 
 Status: **Belum** · **Sedang dikerjakan** · **Selesai** (berjalan di link live) · **Teruji** (lulus kasus uji di `docs/05-testing.md`).
 
-- [ ] **FW1** `<isi: butir pertama Fitur Wajib>` · Status: `Belum` · Kasus uji: `(diisi PAS−2)`
-- [ ] **FW2** `<isi: butir kedua>` · Status: `Belum` · Kasus uji: `(diisi PAS−2)`
-- [ ] **FW3** `<isi: butir ketiga>` · Status: `Belum` · Kasus uji: `(diisi PAS−2)`
-- [ ] **Bonus** `<isi: Tantangan Bonus, opsional>` · Status: `Belum` · Kasus uji: `(diisi PAS−2)`
+- [ ] **FW1** `Pilih lauk` · Status: `Belum` · Kasus uji: `(diisi PAS−2)`
+- [ ] **FW2** `Total` · Status: `Belum` · Kasus uji: `(diisi PAS−2)`
+- [ ] **FW3** `Kembalian` · Status: `Belum` · Kasus uji: `(diisi PAS−2)`
+- [ ] **Bonus** `Laporan menu terlaris & jam paling ramai` · Status: `Belum` · Kasus uji: `(diisi PAS−2)`
 
 Jumlah baris FW mengikuti jumlah butir di bank kasus; tambah atau hapus baris kalau jumlahnya bukan tiga. Tantangan Bonus opsional: menambah nilai PAS sampai 10 poin, dengan nilai akhir PAS maksimal 100. Bonus hanya dihitung kalau semua FW berjalan di link live. Centang kotak `[x]` hanya kalau status sudah **Teruji**, lalu ganti `(diisi PAS−2)` dengan kode kasus ujinya, misalnya `U01, U04`.
 
@@ -208,12 +208,12 @@ Semua angka adalah **batas bawah** ("minimal"), kecuali durasi video dan ukuran 
 
 | | |
 |---|---|
-| Tool AI yang saya pakai | `<isi: nama tool>` |
-| Saya pakai untuk | `<isi: misalnya menyusun pertanyaan wawancara, mengecek pseudocode, menulis kode awal FW2>` |
-| Tidak saya pakai untuk | `<isi: misalnya mengarang jawaban narasumber atau data transaksi>` |
+| Tool AI yang saya pakai | `ChatGPT` |
+| Saya pakai untuk | `Membantu memahami konteks tugas lebih detail, membantu membuat checklist alur pengerjaan dan membantu melakukan pnegecekan coding` |
+| Tidak saya pakai untuk | `mengarang jawaban dari narsumber warteg yang dilakukan observasi` |
 | Jumlah entri journal / kesalahan AI ditemukan | `<isi: misalnya 6 entri / 3 kesalahan>` |
 
-Pernyataan: `<isi: satu atau dua kalimatmu sendiri bahwa kamu memahami isi repo ini dan bisa menjelaskannya tanpa AI>`
+Pernyataan: `saya memahami apa yang perlu di buat dalam repositori ini untuk membuat rancangan sistem POS kasir, sesuai judul yang saya ambil dan bisa dipertanggungjawabkan untuk data yang saya kerjakan`
 
 ## 12. Privasi
 
