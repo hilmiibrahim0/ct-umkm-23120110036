@@ -98,8 +98,8 @@ Jangan membuka `index.html` dengan klik dua kali (alamat `file://`), karena brow
 
 **Sebelum menulis fitur pertama (PAS−6), ganti nama aplikasi di dua tempat dengan nama yang sama**, misalnya `servisjam-<NIM>`:
 
-1. `js/app.js`: baris `CTStorage.open('catatan-demo')` menjadi `CTStorage.open('servisjam-<NIM>')`.
-2. `data/sample.json`: nilai `"app": "catatan-demo"` menjadi `"app": "servisjam-<NIM>"`.
+1. `js/app.js`: baris `CTStorage.open('warteg-23120110036')` menjadi `CTStorage.open('servisjam-<NIM>')`.
+2. `data/sample.json`: nilai `"app": "warteg-23120110036"` menjadi `"app": "servisjam-<NIM>"`.
 
 Kalau hanya satu yang diganti, saat pertama dibuka aplikasi menampilkan "Data contoh tidak dimuat". Kalau keduanya tidak diganti, datamu bercampur dengan data demo di browser yang sama.
 
